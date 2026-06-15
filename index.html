@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte - Café: A Força que Move o Brasil</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Segoe UI', sans-serif;
+    }
+
+    body{
+        background:#f5f1ea;
+        color:#333;
+        line-height:1.7;
+    }
+
+    header{
+        background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1447933601403-0c6688de566e');
+        background-size:cover;
+        background-position:center;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        color:white;
+    }
+
+    header h1{
+        font-size:4rem;
+        text-shadow:2px 2px 10px black;
+    }
+
+    header p{
+        font-size:1.3rem;
+        margin-top:20px;
+    }
+
+    nav{
+        background:#4e342e;
+        position:sticky;
+        top:0;
+        z-index:1000;
+    }
+
+    nav ul{
+        display:flex;
+        justify-content:center;
+        list-style:none;
+        flex-wrap:wrap;
+    }
+
+    nav ul li a{
+        display:block;
+        color:white;
+        padding:18px 25px;
+        text-decoration:none;
+        transition:.3s;
+    }
+
+    nav ul li a:hover{
+        background:#795548;
+    }
+
+    section{
+        padding:80px 10%;
+    }
+
+    .titulo{
+        text-align:center;
+        margin-bottom:50px;
+        color:#4e342e;
+        font-size:2.5rem;
+    }
+
+    .grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+        gap:30px;
+    }
+
+    .card{
+        background:white;
+        padding:30px;
+        border-radius:15px;
+        box-shadow:0 5px 15px rgba(0,0,0,.1);
+        transition:.4s;
+    }
+
+    .card:hover{
+        transform:translateY(-10px);
+    }
+
+    .card h3{
+        color:#6d4c41;
+        margin-bottom:15px;
+    }
+
+    .banner{
+        background:#6d4c41;
+        color:white;
+        text-align:center;
+        padding:70px 10%;
+    }
+
+    .estatisticas{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+        gap:25px;
+        text-align:center;
+    }
+
+    .numero{
+        font-size:3rem;
+        font-weight:bold;
+        color:#ffcc80;
+    }
+
+    .timeline{
+        position:relative;
+        margin-top:40px;
+    }
+
+    .timeline::before{
+        content:'';
+        position:absolute;
+        left:50%;
+        width:4px;
+        height:100%;
+        background:#8d6e63;
+    }
+
+    .evento{
+        width:45%;
+        background:white;
+        padding:20px;
+        margin:20px 0;
+        border-radius:10px;
+        box-shadow:0 3px 10px rgba(0,0,0,.1);
+    }
+
+    .evento:nth-child(odd){
+        margin-left:0;
+    }
+
+    .evento:nth-child(even){
+        margin-left:55%;
+    }
+
+    footer{
+        background:#3e2723;
+        color:white;
+        text-align:center;
+        padding:30px;
+    }
+
+    .botao{
+        display:inline-block;
+        margin-top:25px;
+        padding:15px 35px;
+        background:#ffcc80;
+        color:#3e2723;
+        text-decoration:none;
+        border-radius:50px;
+        font-weight:bold;
+        transition:.3s;
+    }
+
+    .botao:hover{
+        background:white;
+    }
+
+    @media(max-width:768px){
+
+        header h1{
+            font-size:2.5rem;
+        }
+
+        .timeline::before{
+            left:10px;
+        }
+
+        .evento,
+        .evento:nth-child(even){
+            width:100%;
+            margin-left:0;
+            padding-left:30px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>AGRO FORTE</h1>
+        <p>O Café: Tradição, Tecnologia e Desenvolvimento para o Brasil</p>
+        <a href="#cafe" class="botao">Explorar</a>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#cafe">Sobre</a></li>
+        <li><a href="#producao">Produção</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#historia">História</a></li>
+        <li><a href="#estatisticas">Dados</a></li>
+    </ul>
+</nav>
+
+<section id="cafe">
+    <h2 class="titulo">A Força do Café Brasileiro</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>☕ Tradição</h3>
+            <p>
+                O café faz parte da identidade brasileira há séculos.
+                Presente nas propriedades rurais e nas mesas das famílias,
+                tornou-se símbolo de acolhimento e cultura.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Sustentabilidade</h3>
+            <p>
+                A cafeicultura moderna utiliza técnicas sustentáveis,
+                preservando recursos naturais e promovendo a produção
+                responsável para as futuras gerações.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚜 Tecnologia</h3>
+            <p>
+                Máquinas modernas, monitoramento climático e agricultura
+                de precisão tornam a produção mais eficiente e produtiva.
+            </p>
+        </div>
+    </div>
+</section>
+
+<div class="banner">
+    <h2>Agro Forte é Agro Inteligente</h2>
+    <p>
+        O café conecta o campo à cidade, gerando empregos,
+        desenvolvimento econômico e reconhecimento internacional.
+    </p>
+</div>
+
+<section id="producao">
+    <h2 class="titulo">Ciclo de Produção do Café</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>1. Plantio</h3>
+            <p>Seleção das mudas e preparo adequado do solo.</p>
+        </div>
+
+        <div class="card">
+            <h3>2. Cultivo</h3>
+            <p>Cuidados com irrigação, adubação e manejo agrícola.</p>
+        </div>
+
+        <div class="card">
+            <h3>3. Colheita</h3>
+            <p>Retirada dos frutos maduros para garantir qualidade.</p>
+        </div>
+
+        <div class="card">
+            <h3>4. Beneficiamento</h3>
+            <p>Secagem, classificação e preparo dos grãos.</p>
+        </div>
+
+        <div class="card">
+            <h3>5. Torra</h3>
+            <p>Desenvolvimento dos aromas e sabores característicos.</p>
+        </div>
+
+        <div class="card">
+            <h3>6. Consumo</h3>
+            <p>O produto chega às cafeterias e residências.</p>
+        </div>
+    </div>
+</section>
+
+<section id="beneficios">
+    <h2 class="titulo">Benefícios do Café</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>⚡ Energia</h3>
+            <p>Auxilia na disposição física e mental.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Concentração</h3>
+            <p>Contribui para atenção e produtividade.</p>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ Antioxidantes</h3>
+            <p>Possui compostos importantes para o organismo.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌎 Economia</h3>
+            <p>Movimenta cadeias produtivas e gera empregos.</p>
+        </div>
+    </div>
+</section>
+
+<section id="historia">
+    <h2 class="titulo">Linha do Tempo do Café</h2>
+
+    <div class="timeline">
+
+        <div class="evento">
+            <h3>Século XVIII</h3>
+            <p>Chegada do café ao Brasil.</p>
+        </div>
+
+        <div class="evento">
+            <h3>Século XIX</h3>
+            <p>Expansão da produção e fortalecimento da economia.</p>
+        </div>
+
+        <div class="evento">
+            <h3>Século XX</h3>
+            <p>Modernização das lavouras e exportações.</p>
+        </div>
+
+        <div class="evento">
+            <h3>Século XXI</h3>
+            <p>Produção sustentável e agricultura de precisão.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="estatisticas">
+    <h2 class="titulo">O Café em Números</h2>
+
+    <div class="estatisticas">
+
+        <div class="card">
+            <div class="numero">+300 mil</div>
+            <p>Produtores de Café</p>
+        </div>
+
+        <div class="card">
+            <div class="numero">5 mil+</div>
+            <p>Municípios Envolvidos</p>
+        </div>
+
+        <div class="card">
+            <div class="numero">Milhões</div>
+            <p>de Sacas Produzidas</p>
+        </div>
+
+        <div class="card">
+            <div class="numero">100+</div>
+            <p>Países Importadores</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>AGRO FORTE • CAFÉ</h2>
+    <p>
+        Cultivando qualidade, inovação e desenvolvimento para o Brasil.
+    </p>
+    <p>&copy; 2026 - Projeto Educacional Agro Forte</p>
+</footer>
+
+</body>
+</html>
